@@ -1,17 +1,13 @@
-# Terraform directories and state
-.terraform/
+# Terraform state files
 *.tfstate
 *.tfstate.backup
-*.tfvars
 
-# Crash log files
+# Terraform directories
+.terraform/
+.envs/*/.terraform/
+.terraform.lock.hcl
+
+# Crash logs
 crash.log
-
-# Exclude sensitive files
-*.pem
-*.key
-
-# Ignore provider binaries
-.terraform/providers/
 
 
