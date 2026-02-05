@@ -1,13 +1,6 @@
-# Terraform state files
+# Terraform
 *.tfstate
-*.tfstate.backup
-
-# Terraform directories
+*.tfstate.*
 .terraform/
-.envs/*/.terraform/
 .terraform.lock.hcl
-
-# Crash logs
-crash.log
-
 
